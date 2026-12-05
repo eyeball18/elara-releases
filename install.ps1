@@ -1,5 +1,5 @@
 # Elara one-line installer (Windows PowerShell 5.1 or newer, no admin needed).
-#   irm https://raw.githubusercontent.com/iooioioioi/elara-releases/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/eyeball18/elara-releases/main/install.ps1 | iex
 # Downloads the latest release, checks its size and SHA-256, then hands over to Elara.exe, which opens its own install window.
 # If anything does not match, it stops and installs nothing.
 #
@@ -7,7 +7,7 @@
 # SHA-256 check only catches a damaged or mismatched download, not a hijacked GitHub). Elara.exe then verifies the manifest signature
 # itself with the public keys built into it, and every later update is checked against the same keys.
 param(
-  [string]$BaseUrl = "https://github.com/iooioioioi/elara-releases/releases/latest/download",
+  [string]$BaseUrl = "https://github.com/eyeball18/elara-releases/releases/latest/download",
   [switch]$DryRun
 )
 
