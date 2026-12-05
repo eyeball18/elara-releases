@@ -8,7 +8,7 @@ Elara is a Windows app that keeps a vault of notes. AI apps such as Claude Code,
 2. Paste this line and press Enter:
 
 ```
-irm https://raw.githubusercontent.com/iooioioioi/elara-releases/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/eyeball18/elara-releases/main/install.ps1 | iex
 ```
 
 You do not need admin rights. The script downloads Elara, checks that the file is the one that was published, and installs it. When it finishes, open Elara from the Start menu (type Elara).
@@ -57,7 +57,7 @@ On some Windows 11 PCs, Smart App Control blocks unsigned apps without the "More
 Paste this into PowerShell. Close Elara, Claude Code, Claude Desktop and Cursor first.
 
 ```
-irm https://raw.githubusercontent.com/iooioioioi/elara-releases/main/uninstall.ps1 | iex
+irm https://raw.githubusercontent.com/eyeball18/elara-releases/main/uninstall.ps1 | iex
 ```
 
 It removes Elara, its Start menu shortcut and its entries in your AI apps' settings. It asks "Remove Elara? (y/N)" first, and asks again before it deletes any vault folder.
