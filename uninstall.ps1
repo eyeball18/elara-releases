@@ -1,12 +1,12 @@
 # Elara one-line uninstaller (Windows PowerShell 5.1 or newer, no admin needed).
-#   irm https://raw.githubusercontent.com/iooioioioi/elara-releases/main/uninstall.ps1 | iex
+#   irm https://raw.githubusercontent.com/eyeball18/elara-releases/main/uninstall.ps1 | iex
 # Removes what install.ps1 put on this PC: Elara's AI connections, the Start Menu shortcut and the Elara folder.
 # It never deletes your vault folders (your notes) and never touches anything outside the Elara folder except
 # the Elara entries in the AI apps' config files and the Start Menu shortcut. It never kills a process.
 #
 # Piping to iex cannot pass flags. The one "Remove Elara? (y/N)" question is asked on the console, so just answer it.
 # To skip the question (or to preview with -WhatIf):
-#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/iooioioioi/elara-releases/main/uninstall.ps1))) -Yes
+#   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/eyeball18/elara-releases/main/uninstall.ps1))) -Yes
 # With no console (a pipe, a scheduled task) and no -Yes it refuses; ELARA_UNINSTALL_YES=1 counts as -Yes.
 # It runs the installed Elara.exe --elara-reset first (disconnects every AI app, forgets the vaults, removes Elara's settings under ~/.ekv
 # and its app profile). Your vault folders are kept unless you answer y to "Also delete these vault folders and their notes?" or pass -DeleteVaults.
